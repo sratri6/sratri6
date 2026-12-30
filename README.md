@@ -104,7 +104,6 @@ I specialize in transforming complex data ecosystems into scalable, secure, gove
 
 ### 🌍 Global Exposure & Mobility
 
-- 🌐 **International Client Engagement:** Experienced in onsite client visits to the UK, collaborating with international stakeholders.
 - 🇬🇧 **UK Client Experience:** Onsite engagement with UK-based clients, including stakeholder discussions, technical presentations and cross-functional collaboration.
 - 🇺🇸 **US Business Travel:** Valid USA B1/B2 visitor visa until 2029.
 
