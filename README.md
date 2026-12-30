@@ -10,7 +10,7 @@ I specialize in transforming complex data ecosystems into scalable, secure, gove
 
 - 💼 Currently working as a **Data Engineering Lead at WNS Global Services**, driving enterprise data engineering initiatives and platform modernization.
 - 🏗️ Experienced in designing **enterprise data architectures, HLD/LLD, scalable ETL/ELT frameworks and data integration solutions**.
-- 🔄 Specialized in modernizing legacy data platforms using **SQL Server, SSIS, Azure Databricks and Microsoft Fabric**.
+- 🔄 Specialized in modernizing legacy data platforms using **SQL Server, SSIS and Microsoft Fabric**.
 - 🔐 Strong focus on **data governance, regulatory compliance, data security, data modeling and enterprise data standards**.
 - ⚡ Passionate about engineering automation using **Python, PowerShell and AI-assisted development**.
 - 🤖 Exploring **Generative AI, RAG architectures, LLMs and Agentic AI** to transform traditional data engineering workflows.
@@ -22,7 +22,7 @@ I specialize in transforming complex data ecosystems into scalable, secure, gove
 
 - 🏅 Microsoft Certified: Fabric Data Engineer Associate (DP-700)
 - 🏅 Microsoft Certified: Azure Database Administrator Associate (DP-300)
-- 🎓 WNS Women in Leadership Programme – Cornell University (Expected completion: March 2027)
+- 🎓 WNS Women in Leadership Programme – Cornell University (Ongoing)
 
 ---
 
